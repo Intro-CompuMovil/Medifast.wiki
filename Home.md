@@ -27,10 +27,10 @@ Mini biografía:
 [Diagrama de Casos de Uso](https://livejaverianaedu-my.sharepoint.com/:w:/g/personal/salamanca-andres_javeriana_edu_co/Eb2Any-6EaFLipbhET4i5zsBEVw04Mvpj6wu7HxWU2QmIQ?e=Zf1tok)
 
 ### Diagrama de Clases
-![Diagrama de Clases](enlace-a-diagrama-clases.png)
+![Diagrama de Clases](https://github.com/Intro-CompuMovil/Medifast/blob/main/Diagrama%20de%20clases.png)
 
 ### Mockups de Pantallas Principales
-Aquí puedes encontrar las pantallas principales de nuestra aplicación diseñadas con Balsamiq:
+Aquí puedes encontrar las pantallas principales de nuestra aplicación diseñadas con Figma:
 - [Página de Inicio](enlace-a-mockup-inicio.png)
 - [Página de Perfil del Usuario](enlace-a-mockup-perfil.png)
 - [Página de Registro de Datos](enlace-a-mockup-registro.png)
