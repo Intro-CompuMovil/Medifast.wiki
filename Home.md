@@ -15,7 +15,7 @@ Mini biografía:
 
 ### Andres Salamanca
 ![Andres Salamanca](enlace-a-foto-andres.jpg)
-Mini biografía: 
+Mini biografía: Tengo 20 años y me apasiona la tecnología. Disfruto programar en Python, C++, Java y JavaScript. Adoro los videojuegos y soy un entusiasta del gimnasio. También me encanta leer libros para seguir aprendiendo y creciendo.
 
 ### Alejandro Salamanca
 ![Alejandro Salamanca](enlace-a-foto-alejandro.jpg)
