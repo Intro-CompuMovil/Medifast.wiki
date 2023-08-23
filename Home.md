@@ -15,7 +15,7 @@ Mini biografía:
 
 ### Andres Salamanca
 ![Andres Salamanca](enlace-a-foto-andres.jpg)
-Mini biografía: Tengo 20 años y me apasiona la tecnología. Disfruto programar en Python, C++, Java y JavaScript. Adoro los videojuegos y soy un entusiasta del gimnasio. También me encanta leer libros para seguir aprendiendo y creciendo.
+Mini biografía: Soy Andrés Salamanca, tengo 20 años y me intereso por la tecnología. He trabajado con lenguajes como Python, C++, Java y JavaScript. Disfruto de los videojuegos, ocasionalmente voy al gimnasio y leo libros en mi tiempo libre.
 
 ### Alejandro Salamanca
 ![Alejandro Salamanca](enlace-a-foto-alejandro.jpg)
@@ -31,6 +31,8 @@ Mini biografía:
 
 ### Mockups de Pantallas Principales
 Aquí puedes encontrar las pantallas principales de nuestra aplicación diseñadas con Figma:
+- [Link de Figma](https://www.figma.com/file/lqQM5Y3vgXVqkinoDqhfa7/Medifast?type=design&node-id=0%3A1&mode=design&t=EwYu2kj2Xxim0G6r-1)
+**Fotos**
 - [Página de Inicio](enlace-a-mockup-inicio.png)
 - [Página de Perfil del Usuario](enlace-a-mockup-perfil.png)
 - [Página de Registro de Datos](enlace-a-mockup-registro.png)
