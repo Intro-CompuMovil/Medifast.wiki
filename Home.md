@@ -19,7 +19,7 @@ Mini biografía: Soy Andrés Salamanca, tengo 20 años y me intereso por la tecn
 
 ### Alejandro Salamanca
 ![Alejandro Salamanca](enlace-a-foto-alejandro.jpg)
-Mini biografía: 
+Mini biografía: Soy Alejandro Salamanca y tengo 20 años, me interesa mucho la tecnología y sobre todo la programación. Me gusta trabajar con lenguajes de programación como Java, C++, Rust y entre otros. En mis tiempos libres me gusta mucho ir a gimnasio e investigar sobre nuevas tecnologías relacionadas con mi carrera. 
 
 ## Entregables Iniciales
 
