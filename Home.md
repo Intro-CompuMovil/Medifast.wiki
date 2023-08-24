@@ -40,6 +40,10 @@ Aquí puedes encontrar las pantallas principales de nuestra aplicación diseñad
 - ![Pagina De pedir Doctores](https://github.com/Intro-CompuMovil/Medifast/blob/main/Medifast%20images/iPhone%2014%20Pro%20-%205.png)
 - ![Pagina De pedir Doctor](https://github.com/Intro-CompuMovil/Medifast/blob/main/Medifast%20images/iPhone%2014%20Pro%20-%206.png)
 - ![Pagina del Doctor](https://github.com/Intro-CompuMovil/Medifast/blob/main/Medifast%20images/iPhone%2014%20Pro%20-%203.png)
+- ![Pagina pacientes doctor](https://github.com/Intro-CompuMovil/Medifast/blob/main/Medifast%20images/iPhone%2014%20Pro%20-%207.png)
+- ![Pagina próxima cita](https://github.com/Intro-CompuMovil/Medifast/blob/main/Medifast%20images/iPhone%2014%20Pro%20-%208.png)
+- ![Pagina Tu Horario](https://github.com/Intro-CompuMovil/Medifast/blob/main/Medifast%20images/iPhone%2014%20Pro%20-%209.png)
+- ![Pagina solicitudes](https://github.com/Intro-CompuMovil/Medifast/blob/main/Medifast%20images/iPhone%2014%20Pro%20-%2010.png)
 ---
 
 ¡Gracias por visitar nuestro repositorio! Estamos emocionados por desarrollar **Medifast** y esperamos contribuir con una solución significativa para la comunidad.
