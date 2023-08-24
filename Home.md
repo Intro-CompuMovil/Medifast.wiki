@@ -31,11 +31,15 @@ Mini biografía: Soy Alejandro Salamanca y tengo 20 años, me interesa mucho la 
 ### Mockups de Pantallas Principales
 Aquí puedes encontrar las pantallas principales de nuestra aplicación diseñadas con Figma:
 - [Link de Figma](https://www.figma.com/file/lqQM5Y3vgXVqkinoDqhfa7/Medifast?type=design&node-id=0%3A1&mode=design&t=EwYu2kj2Xxim0G6r-1)
-<br>**Fotos**
-- [Página de Inicio](enlace)
-- [Página de Perfil del Usuario](enlace-a-mockup-perfil.png)
-- [Página de Registro de Datos](enlace-a-mockup-registro.png)
+<br>
+### Fotos
 
+- ![Página de Inicio](https://github.com/Intro-CompuMovil/Medifast/blob/main/Medifast%20images/iPhone%2014%20Pro%20-%201.png)
+- ![Página de del Usuario](https://github.com/Intro-CompuMovil/Medifast/blob/main/Medifast%20images/iPhone%2014%20Pro%20-%202.png)
+- ![Página de Perfil del Usuario](https://github.com/Intro-CompuMovil/Medifast/blob/main/Medifast%20images/iPhone%2014%20Pro%20-%204.png)
+- ![Pagina De pedir Doctores](https://github.com/Intro-CompuMovil/Medifast/blob/main/Medifast%20images/iPhone%2014%20Pro%20-%205.png)
+- ![Pagina De pedir Doctor](https://github.com/Intro-CompuMovil/Medifast/blob/main/Medifast%20images/iPhone%2014%20Pro%20-%206.png)
+- ![Pagina del Doctor](https://github.com/Intro-CompuMovil/Medifast/blob/main/Medifast%20images/iPhone%2014%20Pro%20-%203.png)
 ---
 
 ¡Gracias por visitar nuestro repositorio! Estamos emocionados por desarrollar **Medifast** y esperamos contribuir con una solución significativa para la comunidad.
