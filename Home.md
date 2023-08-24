@@ -14,7 +14,7 @@ Mini biografía:
 Mini biografía: 
 
 ### Andres Salamanca
-![Andres Salamanca](enlace-a-foto-andres.jpg)
+![Andres Salamanca](https://livejaverianaedu-my.sharepoint.com/:i:/g/personal/salamanca-andres_javeriana_edu_co/EWybibu5nsVBkW4mCtI_kk4B1BawY0H6whuv4QzJLY8qGw?e=JtpQ2i)
 Mini biografía: Soy Andrés Salamanca, tengo 20 años y me intereso por la tecnología. He trabajado con lenguajes como Python, C++, Java y JavaScript. Disfruto de los videojuegos, ocasionalmente voy al gimnasio y leo libros en mi tiempo libre.
 
 ### Alejandro Salamanca
