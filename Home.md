@@ -33,7 +33,7 @@ Mini biografía: Soy Alejandro Salamanca y tengo 20 años, me interesa mucho la 
 Aquí puedes encontrar las pantallas principales de nuestra aplicación diseñadas con Figma:
 - [Link de Figma](https://www.figma.com/file/lqQM5Y3vgXVqkinoDqhfa7/Medifast?type=design&node-id=0%3A1&mode=design&t=EwYu2kj2Xxim0G6r-1)
 <br>**Fotos**
-- [Página de Inicio](enlace-a-inicio-mockup)
+- [Página de Inicio](![image](https://github.com/Intro-CompuMovil/Medifast/assets/105326934/082b47c2-0b74-49c8-8929-1be495d4c428))
 - [Página de Perfil del Usuario](enlace-a-mockup-perfil.png)
 - [Página de Registro de Datos](enlace-a-mockup-registro.png)
 
