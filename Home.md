@@ -17,7 +17,7 @@ Mini biografía:
 ![Andres Salamanca](https://github.com/Andres-Salamanca/foto/blob/main/Mifoto.jpeg)<br>mini biografía: Soy Andrés Salamanca, tengo 20 años y me intereso por la tecnología. He trabajado con lenguajes como Python, C++, Java y JavaScript. Disfruto de los videojuegos, ocasionalmente voy al gimnasio y leo libros en mi tiempo libre.
 
 ### Alejandro Salamanca
-![Alejandro Salamanca](enlace_foto.jpg)
+![Alejandro Salamanca](https://github.com/ALEYI17/lox_learning/blob/main/imagenmia.jpeg)
 Mini biografía: Soy Alejandro Salamanca y tengo 20 años, me interesa mucho la tecnología y sobre todo la programación. Me gusta trabajar con lenguajes de programación como Java, C++, Rust y entre otros. En mis tiempos libres me gusta mucho ir a gimnasio e investigar sobre nuevas tecnologías relacionadas con mi carrera. 
 
 ## Entregables Iniciales
