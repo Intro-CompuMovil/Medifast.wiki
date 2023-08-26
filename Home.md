@@ -46,4 +46,4 @@ Aquí puedes encontrar las pantallas principales de nuestra aplicación diseñad
 - ![Pagina solicitudes](https://github.com/Intro-CompuMovil/Medifast/blob/main/Medifast%20images/iPhone%2014%20Pro%20-%2010.png)
 ---
 
-¡Gracias por visitar nuestro repositorio! Estamos emocionados por desarrollar **Medifast** y esperamos contribuir con una solución significativa para la comunidad.
+¡Gracias por visitar nuestro repositorio! Estamos emocionados por desarrollar **Medifast** y esperamos contribuir con una solución significativa para la comunidad
