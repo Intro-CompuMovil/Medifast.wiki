@@ -6,8 +6,8 @@ Bienvenidos al repositorio del proyecto **Medifast** desarrollado por el grupo *
 ## Integrantes
 
 ### Juan Hernandez Rodriguez
-![Juan Hernandez Rodriguez](WhatsApp Image 2023-08-30 at 11 38 10 PM](https://github.com/Intro-CompuMovil/Medifast/assets/63880026/f3ad9d7b-100a-49c5-8467-16a1e3ef013e)
-)
+![Juan Hernandez Rodriguez](https://github.com/Intro-CompuMovil/Medifast/assets/63880026/f3ad9d7b-100a-49c5-8467-16a1e3ef013e)
+
 Mini biografía: 
 
 ### Sara Peña Gomez
