@@ -8,7 +8,7 @@ Bienvenidos al repositorio del proyecto **Medifast** desarrollado por el grupo *
 ### Juan Hernandez Rodriguez
 ![Juan Hernandez Rodriguez](https://github.com/Intro-CompuMovil/Medifast/assets/63880026/f3ad9d7b-100a-49c5-8467-16a1e3ef013e)
 
-Mini biografía: 
+Mini biografía: Soy Juan David Hernandez, tengo 20 años, estoy estudiando ingeniería de sistemas y bioingeniería, me interesan mucho las tecnologías emergentes en la rama de la salud. me gusta programar en java y en c++. en mis tiempos libres suelo jugar video juegos, hacer ejercicio o salir a dar una vuelta.
 
 ### Sara Peña Gomez
 ![Sara Peña Gomez](https://github.com/Intro-CompuMovil/Medifast/assets/94878936/4ff4a28f-545e-4efe-b6a1-581cf7a1b5cc)
