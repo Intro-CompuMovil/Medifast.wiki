@@ -11,7 +11,7 @@ Bienvenidos al repositorio del proyecto **Medifast** desarrollado por el grupo *
 Mini biografía: 
 
 ### Sara Peña Gomez
-![Sara Peña Gomez][IMG_2320](https://github.com/Intro-CompuMovil/Medifast/assets/94878936/4ff4a28f-545e-4efe-b6a1-581cf7a1b5cc)
+![Sara Peña Gomez](https://github.com/Intro-CompuMovil/Medifast/assets/94878936/4ff4a28f-545e-4efe-b6a1-581cf7a1b5cc)
 
 Mini biografía: Soy Sara Peña, tengo 21 años. Me gusta la tecnilogía, he trabajado con lenguajes de programación como Python, Java, C, C++, Java, HTML, entre otros. Me gustan los videojuegos, la musica y a veces en mis tiempos libres toco guitarra. 
 
