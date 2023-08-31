@@ -6,7 +6,8 @@ Bienvenidos al repositorio del proyecto **Medifast** desarrollado por el grupo *
 ## Integrantes
 
 ### Juan Hernandez Rodriguez
-![Juan Hernandez Rodriguez](enlace-a-foto-juan.jpg)
+![Juan Hernandez Rodriguez](![WhatsApp Image 2023-08-30 at 11 38 10 PM](https://github.com/Intro-CompuMovil/Medifast/assets/63880026/f3ad9d7b-100a-49c5-8467-16a1e3ef013e)
+)
 Mini biografía: 
 
 ### Sara Peña Gomez
@@ -15,6 +16,7 @@ Mini biografía:
 Mini biografía: Soy Sara Peña, tengo 21 años. Me gusta la tecnilogía, he trabajado con lenguajes de programación como Python, Java, C, C++, Java, HTML, entre otros. Me gustan los videojuegos, la musica y a veces en mis tiempos libres toco guitarra. 
 
 ### Andres Salamanca
+
 ![Andres Salamanca](https://github.com/Andres-Salamanca/foto/blob/main/Mifoto.jpeg)<br>mini biografía: Soy Andrés Salamanca, tengo 20 años y me intereso por la tecnología. He trabajado con lenguajes como Python, C++, Java y JavaScript. Disfruto de los videojuegos, ocasionalmente voy al gimnasio y leo libros en mi tiempo libre.
 
 ### Alejandro Salamanca
